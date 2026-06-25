@@ -11,7 +11,7 @@
 
 ---
 
-### 📂 Meus Repositórios de Destaque (Estudos)
+### 📂 Meus Repositórios (Estudos)
 Como estou na graduação, meus principais projetos são práticos e voltados para o aprendizado acadêmico. Aqui você vai encontrar:
 - 📌 Exercícios de lógica e algoritmos
 - 📌 Projetos finais de disciplinas (Web, Banco de Dados, Trabalho de Conclusão de Curso.)
