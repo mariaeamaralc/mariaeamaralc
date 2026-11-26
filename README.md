@@ -1,22 +1,12 @@
- Olá, eu sou a Maria, estou construindo minha base no mundo da tecnologia e usando este espaço para documentar minha evolução acadêmica, meus laboratórios e projetos práticos.
----
-### 🎓 Formação Acadêmica
-- **Graduação em Tecnologias da Informação e Comunicação** | UFSC (Em andamento)
-- **Técnico em Informática para Internet** | IFC (Concluído)
+## Formação
+- Graduação em Tecnologias da Informação e Comunicação, UFSC (em andamento)
+- Técnico em Informática para Internet, IFC (concluído)
 
-### 🛠️ Tecnologias e Ferramentas 
-- **Linguagens:** HTML5, CSS3, JavaScript, React, Python
-- **Banco de Dados:** MySQL / PostgreSQL
-- **Ferramentas:** Git, GitHub, VS Code
+## Tecnologias
+HTML5, CSS3, JavaScript, React, Python, MySQL, PostgreSQL, Git, GitHub, VS Code
 
----
+## Repositórios
+Projetos e exercícios da graduação: lógica e algoritmos, Web, Banco de Dados e Trabalho de Conclusão de Curso.
 
-### 📂 Meus Repositórios (Estudos)
-Como estou na graduação, meus principais projetos são práticos e voltados para o aprendizado acadêmico. Aqui você vai encontrar:
-- 📌 Exercícios de lógica e algoritmos
-- 📌 Projetos finais de disciplinas (Web, Banco de Dados, Trabalho de Conclusão de Curso.)
----
-
-### 📬 Vamos nos conectar?
-- LinkedIn: www.linkedin.com/in/maria-amaral-371ba9377
-- E-mail: mariadamaralcosta@gmail.com
+## Contato
+[LinkedIn](https://www.linkedin.com/in/maria-amaral-371ba9377) · [mariadamaralcosta@gmail.com](mailto:mariadamaralcosta@gmail.com)
